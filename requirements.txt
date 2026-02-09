@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pandas
+pydantic
+python-multipart
+pymysql
+python-dotenv
+sqlalchemy
+cryptography

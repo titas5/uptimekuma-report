@@ -1,0 +1,29 @@
+INFO:     Started server process [35792]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:64124 - "GET /api/monitors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59757 - "GET /api/downtime?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50676 - "GET / HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50676 - "GET /api/monitors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50676 - "GET /api/downtime?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7799 - "GET /api/trends?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58046 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58046 - "GET /css/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58046 - "GET /js/app.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58046 - "GET /api/monitors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58046 - "GET /api/downtime?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:28309 - "GET /api/trends?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58046 - "GET /api/downtime?monitor_id=1&days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42641 - "GET /api/trends?monitor_id=1&days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:21975 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:43807 - "GET /api/downtime?monitor_id=1&days=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:18510 - "GET /api/trends?monitor_id=1&days=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:29803 - "GET /api/downtime?monitor_id=1&days=15 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9421 - "GET /api/trends?monitor_id=1&days=15 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4062 - "GET / HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:4062 - "GET /css/style.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:4062 - "GET /api/monitors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4062 - "GET /api/downtime?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39570 - "GET /api/trends?days=30 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42422 - "GET /api/downtime?days=1 HTTP/1.1" 200 OK
